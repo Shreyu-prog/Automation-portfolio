@@ -51,4 +51,5 @@ I am currently exploring internship opportunities where I can combine business t
 
 ## Let's Connect
 
-Open to internships, project collaborations and conversations about AI-powered business solutions.
+- LinkedIn: www.linkedin.com/in/shreyash-pathak-8062b329b
+- Open to internships, project collaborations and conversations about AI-powered business solutions.
