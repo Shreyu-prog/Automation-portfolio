@@ -45,6 +45,19 @@ I diagnosed the issue through execution logs, extracted the first array element 
 - Streamlines enquiry management
 - Prepares follow-up communication for human review
 
+
+## Project Demonstration
+
+### Automation Workflow
+![Workflow](workflow.png)
+
+### Processed Lead Database
+![Database](database.png)
+
+### Automated Follow-up Draft
+![Email Draft](email-draft.png)
+
+
 ## Project Status
 
 Functional prototype tested using fictional customer enquiries.
