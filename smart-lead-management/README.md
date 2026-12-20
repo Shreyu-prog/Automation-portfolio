@@ -45,6 +45,11 @@ I diagnosed the issue through execution logs, extracted the first array element 
 - Streamlines enquiry management
 - Prepares follow-up communication for human review
 
+## Project Status
+
+Functional prototype tested using fictional customer enquiries.
+
+Real-world time savings and classification accuracy have not yet been measured.
 
 ## Project Demonstration
 
@@ -56,10 +61,3 @@ I diagnosed the issue through execution logs, extracted the first array element 
 
 ### Automated Follow-up Draft
 ![Email Draft](email-draft.png)
-
-
-## Project Status
-
-Functional prototype tested using fictional customer enquiries.
-
-Real-world time savings and classification accuracy have not yet been measured.
